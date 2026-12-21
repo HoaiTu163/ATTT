@@ -1,0 +1,46 @@
+﻿--- Q1  Truy cß║¡p hß╗ô s╞í ngo├ái phß║ím vi khoa (th├ánh c├┤ng) ---
+Thß╗¥i ─æiß╗âm            T├ái khoß║ún        Khoa NV  M├ú BN     Khoa BN  H├ánh ─æß╗Öng
+---------------------------------------------------------------------------
+2026-11-20 20:47:03  dd.nguyen.thi.b  Nß╗Öi      BN-10777  Sß║ún      XEM_HO_SO
+2026-11-20 20:51:40  dd.nguyen.thi.b  Nß╗Öi      BN-10812  Ngoß║íi    XEM_HO_SO
+2026-11-20 20:56:12  dd.nguyen.thi.b  Nß╗Öi      BN-10812  Ngoß║íi    XUAT_PDF 
+2026-11-20 21:00:20  dd.nguyen.thi.b  Nß╗Öi      BN-10901  Sß║ún      XEM_HO_SO
+2026-11-20 21:08:15  dd.nguyen.thi.b  Nß╗Öi      BN-10901  Sß║ún      XEM_HO_SO
+2026-11-20 21:22:10  dd.nguyen.thi.b  Nß╗Öi      BN-11013  Sß║ún      XEM_HO_SO
+2026-11-20 21:29:36  dd.nguyen.thi.b  Nß╗Öi      BN-11013  Sß║ún      XUAT_PDF 
+2026-11-20 21:41:19  dd.nguyen.thi.b  Nß╗Öi      BN-11120  Sß║ún      XEM_HO_SO
+2026-11-20 22:31:08  dd.nguyen.thi.b  Nß╗Öi      BN-11200  Nhi      XEM_HO_SO
+(9 d├▓ng kß║┐t quß║ú)
+
+--- Q2  Tß╗òng hß╗úp theo t├ái khoß║ún v├á h├ánh ─æß╗Öng ---
+T├ái khoß║ún        H├ánh ─æß╗Öng  Sß╗æ lß║ºn
+----------------------------------
+dd.nguyen.thi.b  XEM_HO_SO  7     
+dd.nguyen.thi.b  XUAT_PDF   2     
+(2 d├▓ng kß║┐t quß║ú)
+
+--- Q3  Sß╗¡ dß╗Ñng truy cß║¡p khß║⌐n cß║Ñp ---
+T├ái khoß║ún      Sß╗æ lß║ºn break-glass
+---------------------------------
+bs.pham.thi.d  2                 
+(1 d├▓ng kß║┐t quß║ú)
+
+--- Q4  Bß║ún ghi thiß║┐u l├╜ do truy cß║¡p ---
+Tß╗òng bß║ún ghi  Thiß║┐u l├╜ do
+-------------------------
+18            13         
+(1 d├▓ng kß║┐t quß║ú)
+
+--- Q5  Khung thß╗¥i gian lß╗ùi x├íc thß╗▒c ---
+Lß╗ùi ─æß║ºu ti├¬n         Lß╗ùi cuß╗æi c├╣ng      
+----------------------------------------
+2026-11-20 21:03:30  2026-11-20 21:12:31
+(1 d├▓ng kß║┐t quß║ú)
+
+--- Q6  Thß╗¥i l╞░ß╗úng gi├ín ─æoß║ín dß╗ïch vß╗Ñ x├íc thß╗▒c ---
+Lß╗ùi ─æß║ºu ti├¬n         Kh├┤i phß╗Ñc            Gi├ín ─æoß║ín (ph├║t)
+----------------------------------------------------------
+2026-11-20 21:03:30  2026-11-20 21:48:30  45.0            
+(1 d├▓ng kß║┐t quß║ú)
+
+

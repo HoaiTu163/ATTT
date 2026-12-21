@@ -1,0 +1,37 @@
+============================================================================================
+MH-06  CHI SO LUU GIU VA BANG CHUNG XOA - CASE STUDY 1.1B
+Thoi diem danh gia: 2026-12-21. Du lieu GIA LAP.
+============================================================================================
+
+Kho                                      SL    TTL  Da luu      Het han       Trang thai  Con (%)
+--------------------------------------------------------------------------------------------
+S1 Kho goc (raw) - noi bo                30   90n     81n   2026-12-30          CON HAN     100%
+S2 Tap da tach danh (clean)              30  180n     81n   2027-03-30          CON HAN     100%
+S3 Prompt/embedding gui NCC              30   30n     50n   2026-12-01   DA DEN HAN XOA       0%
+S4 Nhat ky truy cap va suy luan         120   90n     50n   2027-01-30          CON HAN     100%
+S5 Ban sao luu cua tap clean             30  180n     81n   2027-03-30          CON HAN     100%
+S6 Moi truong thu nghiem NCC             30   45n     36n   2026-12-30          CON HAN     100%
+
+CHI SO TONG HOP
+--------------------------------------------------------------------------------------------
+  Tong ban ghi dem theo kho:              270
+  So ban ghi con trong han:               240
+  So ban ghi da den han xoa:              30
+  Ty le xoa dung han (ke hoach):          11.1%
+  Ty le thong tin nhay cam con lai sau tach: 0% (xac nhan MH-05 TC-06)
+
+BANG CHUNG XOA (ma xoa tao tu ten kho + ngay het han)
+--------------------------------------------------------------------------------------------
+  S1 Kho goc (raw) - noi bo              | chua den han (2026-12-30) | auto xoa 00:00 ngay 2026-12-30
+  S2 Tap da tach danh (clean)            | chua den han (2027-03-30) | auto xoa 00:00 ngay 2027-03-30
+  S3 Prompt/embedding gui NCC            | xoa 30 ban ghi | 2026-12-01 | ma DEL-D3F44E4E0EF2 | Phong du lieu
+  S4 Nhat ky truy cap va suy luan        | chua den han (2027-01-30) | auto xoa 00:00 ngay 2027-01-30
+  S5 Ban sao luu cua tap clean           | chua den han (2027-03-30) | auto xoa 00:00 ngay 2027-03-30
+  S6 Moi truong thu nghiem NCC           | chua den han (2026-12-30) | auto xoa 00:00 ngay 2026-12-30
+
+BANG CHUNG CAN YEU CUA NHA CUNG CAP
+--------------------------------------------------------------------------------------------
+  1. Deletion Certificate: ten kho, so ban ghi, thoi gian, chu ky so.
+  2. Nhat ky sao luu cho thay ban sao cu da bi ghi de/xoa.
+  3. Ket qua truy van xac nhan khong con tim thay ma PSD trong kho thu nghiem.
+  4. Xoa ca chi muc embedding va ban sao log, khong chi xoa bang chinh.

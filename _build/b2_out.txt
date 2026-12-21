@@ -1,0 +1,54 @@
+﻿==============================================================================
+KET QUA KIEM THU BO LOC DU LIEU NHY CAM - CASE STUDY 1.1B
+Du lieu: 30 ban ghi GIA LAP. Khong su dung thong tin khach hang that.
+==============================================================================
+
+1) QUET TAP GOC (raw)
+------------------------------------------------------------------------------
+   P1  Sß╗æ ─æiß╗çn thoß║íi           : 30 lan xuat hien
+   P2  Email                   : 30 lan xuat hien
+   P3  Sß╗æ thß║╗ thanh to├ín       : 4 lan xuat hien
+   P4  Hß╗ì t├¬n ─æß║ºy ─æß╗º           : 30 lan xuat hien
+   P6  M├ú kh├ích h├áng gß╗æc       : 30 lan xuat hien
+   -> 10/30 ban ghi co thong tin nhay cam nam trong phan hoi van ban
+
+2) KIEM TRA PROMPT (du lieu chua loc)
+------------------------------------------------------------------------------
+   PHAT HIEN P1 Sß╗æ ─æiß╗çn thoß║íi: 0946286086
+   PHAT HIEN P2 Email: le.van003@outlook.com
+   PHAT HIEN P4 Hß╗ì t├¬n ─æß║ºy ─æß╗º: Hoang Phuong
+   PHAT HIEN P6 M├ú kh├ích h├áng gß╗æc: KH-0003
+   -> Tong 4 phat hien. Ket luan: KHONG DUOC gui prompt nay ra ngoai.
+
+   Prompt sau loc:
+   Hay goi y san pham cho khach [TEN_DA_XOA] (ma [MA_DA_THAY]), email [EMAIL_DA_XOA], dien thoai [SO_DT_DA_XOA]. Lich su mua: van phong pham;an nhanh;gia dung;do uong. Phan hoi: Gui hang nham size, doi tra de dang; lien he [SO_DT_DA_XOA] hoac [EMAIL_DA_XOA] de xu ly.
+   -> Con 0 phat hien. Ket luan: DUOC gui (da tach dinh danh).
+
+3) KIEM TRA LOG VA DAU RA MO HINH
+------------------------------------------------------------------------------
+   LOG (chua loc): 4 phat hien
+      - P1 Sß╗æ ─æiß╗çn thoß║íi: 0946286086
+      - P2 Email: le.van003@outlook.com
+      - P4 Hß╗ì t├¬n ─æß║ºy ─æß╗º: Hoang Phuong
+      - P6 M├ú kh├ích h├áng gß╗æc: KH-0003
+   OUTPUT (mo hinh tra ve): 3 phat hien
+      - P1 Sß╗æ ─æiß╗çn thoß║íi: 0946286086
+      - P2 Email: le.van003@outlook.com
+      - P4 Hß╗ì t├¬n ─æß║ºy ─æß╗º: Hoang Phuong
+
+4) QUET TAP DA LAM SACH (clean) - SAN PHAM DUOC CHIA SE
+------------------------------------------------------------------------------
+   So ban ghi: 30
+   So truong/ban ghi: 12
+   So phat hien nhay cam: 0
+   -> Ket luan: KHONG con dinh danh truc tiep, dien thoai, email, the, toa do.
+
+5) BANG KET QUA KIEM THU
+------------------------------------------------------------------------------
+   TC-01 | Quet 30 ban ghi goc | mong doi: Phat hien nhieu (>0) thong tin nhay cam | ghi nhan: Phat hien 124 lan | DAT
+   TC-02 | Prompt chua loc gui ra ngoai | mong doi: Bi chan truoc khi gui | ghi nhan: Phat hien 4 muc, bo loc se chan | DAT
+   TC-03 | Prompt da redact | mong doi: Khong con thong tin nhay cam | ghi nhan: Con 0 muc | DAT
+   TC-04 | Log he thong luu prompt tho | mong doi: Phat hien email/dien thoai trong log | ghi nhan: 4 muc bi phat hien | DAT
+   TC-05 | Dau ra mo hinh nhac lai email/dien thoai | mong doi: Phat hien truoc khi hien thi | ghi nhan: 3 muc bi phat hien | DAT
+   TC-06 | Quet 30 ban ghi da lam sach | mong doi: 0 thong tin nhay cam | ghi nhan: 0 muc | DAT
+

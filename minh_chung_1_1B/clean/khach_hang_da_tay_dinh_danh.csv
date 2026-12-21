@@ -1,0 +1,31 @@
+﻿record_id,ma_khach_hang_an_danh,ma_vai_tro,lich_su_mua,so_lan_mua_12th,gia_tri_mua_12th,thanh_pho,phan_hoi_da_loc,hanh_vi_app,nhan_chien_dich,kenh,ngay_tuong_doi
+R001,PSD-DA2DF634834C,SEG-A,van phong pham;an nhanh;gia dung,4,1341,Can Tho,Gia cao hon mong doi mot chut,cart:P007;view:P014;view:P001,T11-KM2,App,T2
+R002,PSD-0720B90B49F6,SEG-B,do uong;an nhanh,11,1345,Da Nang,"Dat hang luc 9h sang, nhan luc 15h cung ngay",view:P001,T11-KM1,App,T3
+R003,PSD-4389B41CB4DA,SEG-A,van phong pham;an nhanh;gia dung;do uong,14,3197,Ha Noi,"Gui hang nham size, doi tra de dang",search:ca phe,T12-TET,App,T4
+R004,PSD-BA8FF8DED328,SEG-C,gia dung,3,1947,TP HCM,"Nhan vien tu van nhiet tinh, se mua tiep",search:ca phe;cart:P007,T11-VIP,Web,T5
+R005,PSD-4E31631B8F70,SEG-A,my pham,13,924,TP HCM,"Giao hang nhanh, dong goi tot",view:P014,,Store,T6
+R006,PSD-5CE4BFECFBD9,SEG-A,my pham;van phong pham,12,2412,Ha Noi,Gia cao hon mong doi mot chut,view:P014;search:ca phe,T11-KM1,Web,T7
+R007,PSD-9AD3D89E7A2A,SEG-C,my pham,18,4190,Ha Noi,Ve sinh cua hang can cai thien,search:ca phe;view:P001;view:P014,T11-KM2,Web,T8
+R008,PSD-361E61BA98C7,SEG-B,van phong pham;my pham;gia dung;do uong,15,2392,Hai Phong,"Gui hang nham size, doi tra de dang",search:ca phe,,Web,T9
+R009,PSD-A3D2C159C1B6,SEG-A,an nhanh;gia dung;van phong pham;my pham,17,2252,TP HCM,Co ma giam gia nen mua them 2 mon,checkout;search:ca phe;view:P001,,App,T10
+R010,PSD-10520163289E,SEG-A,my pham;van phong pham,12,2877,Can Tho,Ve sinh cua hang can cai thien,cart:P007;checkout,T11-KM1,Web,T11
+R011,PSD-8B21B85C3326,SEG-A,gia dung;van phong pham,5,4626,Ha Noi,San pham ok nhung mau sac khong dung nhu anh,search:ca phe;view:P014;checkout,T11-VIP,Store,T12
+R012,PSD-AEE6A24D33B7,SEG-A,van phong pham,14,4553,Da Nang,"Dat hang luc 9h sang, nhan luc 15h cung ngay",view:P014,T11-KM2,Store,T13
+R013,PSD-88414A0F0785,SEG-A,an nhanh;my pham,18,4749,Hai Phong,"Dung thu on dinh, van de lau hon",cart:P007;checkout;search:ca phe,T11-KM1,App,T14
+R014,PSD-EF1AB4FDD607,SEG-A,an nhanh,6,4538,Hai Phong,"Gui hang nham size, doi tra de dang",view:P001;search:ca phe;cart:P007,,Web,T15
+R015,PSD-B058BEEABCD5,SEG-A,an nhanh;do uong;my pham,6,1561,Ha Noi,Co ma giam gia nen mua them 2 mon,cart:P007;checkout;search:ca phe,T11-KM1,App,T16
+R016,PSD-7FAC66C8243A,SEG-C,do uong;gia dung;my pham;van phong pham,5,1245,Hai Phong,Co ma giam gia nen mua them 2 mon,view:P001;view:P014;view:P022,T11-KM1,Store,T17
+R017,PSD-34B4A90B0140,SEG-C,gia dung,11,851,TP HCM,"Gui hang nham size, doi tra de dang",view:P014,T12-TET,Store,T18
+R018,PSD-CB22FC644C7A,SEG-A,an nhanh,12,2470,Hai Phong,"Gui hang nham size, doi tra de dang",view:P001,T11-KM1,App,T19
+R019,PSD-0FF6635C74B4,SEG-C,gia dung;van phong pham;an nhanh;do uong,17,2682,TP HCM,"Nhan vien tu van nhiet tinh, se mua tiep",view:P001;checkout;view:P022,T11-KM2,Store,T20
+R020,PSD-EECE14E3804B,SEG-B,gia dung;an nhanh;do uong,3,1703,Ha Noi,"Gui hang nham size, doi tra de dang",view:P014,T11-KM2,Web,T21
+R021,PSD-DD041FFB89AF,SEG-B,an nhanh;my pham;gia dung;do uong,4,3396,Hai Phong,San pham ok nhung mau sac khong dung nhu anh,view:P001;view:P022,T11-KM2,Web,T22
+R022,PSD-50DCCC7E0302,SEG-A,an nhanh,16,1087,Da Nang,Thich vi ngot vua phai,cart:P007,T11-KM1,Web,T23
+R023,PSD-DF7A5F8731E1,SEG-C,an nhanh;my pham,1,3037,Can Tho,"Gui hang nham size, doi tra de dang",checkout,T11-KM2,Web,T24
+R024,PSD-AC47B790B71A,SEG-A,my pham,8,1120,Hai Phong,Ve sinh cua hang can cai thien,checkout,,App,T25
+R025,PSD-809A30C6FF90,SEG-C,van phong pham;do uong;my pham,16,855,Da Nang,Gia cao hon mong doi mot chut,checkout;view:P014;view:P001,T11-VIP,App,T26
+R026,PSD-C708EC275A3E,SEG-A,an nhanh;gia dung;van phong pham,2,2830,Hai Phong,San pham ok nhung mau sac khong dung nhu anh,cart:P007,T11-VIP,Store,T27
+R027,PSD-41FF468E1ECC,SEG-B,an nhanh,10,2773,Da Nang,"Giao hang nhanh, dong goi tot",search:ca phe,T11-KM1,App,T28
+R028,PSD-1C39347FDF44,SEG-B,gia dung;van phong pham;do uong;my pham,12,3860,Ha Noi,Thich vi ngot vua phai,search:ca phe;view:P014;checkout,T11-VIP,App,T29
+R029,PSD-93A396F5EEE3,SEG-A,do uong;gia dung;van phong pham,17,1779,TP HCM,Co ma giam gia nen mua them 2 mon,checkout;view:P001,T11-KM1,Web,T30
+R030,PSD-987D63E95DF4,SEG-C,an nhanh;gia dung;my pham;do uong,9,4167,TP HCM,"Dat hang luc 9h sang, nhan luc 15h cung ngay",search:ca phe,,Store,T1

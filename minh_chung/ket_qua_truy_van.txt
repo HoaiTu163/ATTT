@@ -1,0 +1,45 @@
+--- Q1  Truy cập hồ sơ ngoài phạm vi khoa (thành công) ---
+Thời điểm            Tài khoản        Khoa NV  Mã BN     Khoa BN  Hành động
+---------------------------------------------------------------------------
+2026-11-20 20:47:03  dd.nguyen.thi.b  Nội      BN-10777  Sản      XEM_HO_SO
+2026-11-20 20:51:40  dd.nguyen.thi.b  Nội      BN-10812  Ngoại    XEM_HO_SO
+2026-11-20 20:56:12  dd.nguyen.thi.b  Nội      BN-10812  Ngoại    XUAT_PDF 
+2026-11-20 21:00:20  dd.nguyen.thi.b  Nội      BN-10901  Sản      XEM_HO_SO
+2026-11-20 21:08:15  dd.nguyen.thi.b  Nội      BN-10901  Sản      XEM_HO_SO
+2026-11-20 21:22:10  dd.nguyen.thi.b  Nội      BN-11013  Sản      XEM_HO_SO
+2026-11-20 21:29:36  dd.nguyen.thi.b  Nội      BN-11013  Sản      XUAT_PDF 
+2026-11-20 21:41:19  dd.nguyen.thi.b  Nội      BN-11120  Sản      XEM_HO_SO
+2026-11-20 22:31:08  dd.nguyen.thi.b  Nội      BN-11200  Nhi      XEM_HO_SO
+(9 dòng kết quả)
+
+--- Q2  Tổng hợp theo tài khoản và hành động ---
+Tài khoản        Hành động  Số lần
+----------------------------------
+dd.nguyen.thi.b  XEM_HO_SO  7     
+dd.nguyen.thi.b  XUAT_PDF   2     
+(2 dòng kết quả)
+
+--- Q3  Sử dụng truy cập khẩn cấp ---
+Tài khoản      Số lần break-glass
+---------------------------------
+bs.pham.thi.d  2                 
+(1 dòng kết quả)
+
+--- Q4  Bản ghi thiếu lý do truy cập ---
+Tổng bản ghi  Thiếu lý do
+-------------------------
+18            13         
+(1 dòng kết quả)
+
+--- Q5  Khung thời gian lỗi xác thực ---
+Lỗi đầu tiên         Lỗi cuối cùng      
+----------------------------------------
+2026-11-20 21:03:30  2026-11-20 21:12:31
+(1 dòng kết quả)
+
+--- Q6  Thời lượng gián đoạn dịch vụ xác thực ---
+Lỗi đầu tiên         Khôi phục            Gián đoạn (phút)
+----------------------------------------------------------
+2026-11-20 21:03:30  2026-11-20 21:48:30  45.0            
+(1 dòng kết quả)
+

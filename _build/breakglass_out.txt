@@ -1,0 +1,26 @@
+﻿TC-01 | SSO kh├┤ng khß║ú dß╗Ñng, l├╜ do hß╗úp lß╗ç, TTL 30 ph├║t, chß╗ë ─æß╗ìc | CHß║ñP NHß║¼N | Cß║Ñp quyß╗ün ─æß╗ìc 30 ph├║t; ─æ├ú ph├ít cß║únh b├ío tß╗¢i tr╞░ß╗ƒng khoa CNTT v├á Ban gi├ím ─æß╗æc
+TC-02 | L├╜ do m├┤ tß║ú qu├í ngß║»n (d╞░ß╗¢i 10 k├╜ tß╗▒) | Tß╗¬ CHß╗ÉI | Thiß║┐u m├ú l├╜ do hß╗úp lß╗ç hoß║╖c m├┤ tß║ú l├╜ do d╞░ß╗¢i 10 k├╜ tß╗▒
+TC-03 | SSO hoß║ít ─æß╗Öng b├¼nh th╞░ß╗¥ng v├á ─æ├ú c├│ quan hß╗ç ch─âm s├│c | Tß╗¬ CHß╗ÉI | SSO khß║ú dß╗Ñng v├á ─æ├ú c├│ quan hß╗ç ch─âm s├│c: chuyß╗ân vß╗ü quy tr├¼nh th╞░ß╗¥ng
+TC-04 | Y├¬u cß║ºu TTL 180 ph├║t, v╞░ß╗út mß╗⌐c tß╗æi ─æa | CHß║ñP NHß║¼N | TTL y├¬u cß║ºu v╞░ß╗út 60 ph├║t n├¬n bß╗ï cß║»t vß╗ü 60 ph├║t; Cß║Ñp quyß╗ün ─æß╗ìc 60 ph├║t; ─æ├ú ph├ít cß║únh b├ío tß╗¢i tr╞░ß╗ƒng khoa CNTT v├á Ban gi├ím ─æß╗æc
+TC-05 | Y├¬u cß║ºu quyß╗ün GHI ─æß╗æi vß╗¢i ─æ╞ín thuß╗æc | Tß╗¬ CHß╗ÉI | Break-glass chß╗ë cß║Ñp quyß╗ün ─æß╗ìc (READ); y├¬u cß║ºu ghi bß╗ï tß╗½ chß╗æi
+TC-06 | ─Éß╗ìc hß╗ô s╞í sau khi TTL ─æ├ú hß║┐t | Tß╗¬ CHß╗ÉI | Phi├¬n ─æ├ú hß║┐t hß║ín, quyß╗ün tß╗▒ ─æß╗Öng thu hß╗ôi
+TC-07 | Lß║ºn break-glass thß╗⌐ 2 trong 30 ng├áy cß╗ºa c├╣ng t├ái khoß║ún | CHß║ñP NHß║¼N | Cß║Ñp quyß╗ün ─æß╗ìc 45 ph├║t; ─æ├ú ph├ít cß║únh b├ío tß╗¢i tr╞░ß╗ƒng khoa CNTT v├á Ban gi├ím ─æß╗æc
+TC-08 | Lß║ºn break-glass thß╗⌐ 3 trong 30 ng├áy cß╗ºa c├╣ng t├ái khoß║ún | CHß║ñP NHß║¼N | Cß║Ñp quyß╗ün ─æß╗ìc 20 ph├║t; ─æ├ú ph├ít cß║únh b├ío tß╗¢i tr╞░ß╗ƒng khoa CNTT v├á Ban gi├ím ─æß╗æc; ─æ├ú ─æß╗º 3 lß║ºn trong 30 ng├áy n├¬n bß║»t buß╗Öc r├á so├ít an ninh
+TC-09 | SSO khß║ú dß╗Ñng nh╞░ng ch╞░a c├│ quan hß╗ç ch─âm s├│c | Tß╗¬ CHß╗ÉI | SSO khß║ú dß╗Ñng nh╞░ng ch╞░a c├│ quan hß╗ç ch─âm s├│c: phß║úi xin uß╗╖ quyß╗ün tß╗½ khoa ─æiß╗üu trß╗ï, kh├┤ng d├╣ng break-glass
+
+So canh bao sinh ra: 4
+   2026-11-20 21:11 bs.pham.thi.d CANH_BAO_BREAK_GLASS TTL=30 phut, ly do=CAP_CUU
+   2026-11-20 21:14 bs.nguyen.van.f CANH_BAO_BREAK_GLASS TTL=60 phut, ly do=CAP_CUU
+   2026-11-20 22:17 bs.pham.thi.d CANH_BAO_BREAK_GLASS TTL=45 phut, ly do=THIEU_DICH_VU
+   2026-11-20 22:18 bs.pham.thi.d CANH_BAO_BREAK_GLASS TTL=20 phut, ly do=HOI_CHAN
+
+Nhat ky vet (audit trail):
+   2026-11-20 21:11 bs.pham.thi.d CAP_QUYEN TTL=30
+   2026-11-20 21:12 bs.le.thi.e TU_CHOI Thieu ly do
+   2026-11-20 21:13 bs.tran.van.a TU_CHOI SSO hoat dong binh thuong
+   2026-11-20 21:14 bs.nguyen.van.f CAP_QUYEN TTL=60
+   2026-11-20 21:15 dd.nguyen.thi.b TU_CHOI Yeu cau quyen ghi
+   2026-11-20 22:16 bs.pham.thi.d HET_HAN Phien tu dong thu hoi
+   2026-11-20 22:17 bs.pham.thi.d CAP_QUYEN TTL=45
+   2026-11-20 22:18 bs.pham.thi.d CAP_QUYEN TTL=20
+   2026-11-20 22:19 dd.le.thi.g TU_CHOI R7b: phai xin uy quyen
