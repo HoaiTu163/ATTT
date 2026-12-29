@@ -1,0 +1,13 @@
+﻿Mã,Hành động,Liên kết,Chiến lược,Người phụ trách,Thời hạn,Bằng chứng hoàn thành
+A01,"Cách ly 12 máy chủ, cắt VPN cửa hàng, vô hiệu hóa tài khoản admin bị chiếm, thu hồi session","R-01, R-09",Giảm / Chữa,Trưởng ban ATTT (Incident Commander),T+0 đến T+2h,Lệnh cách ly số 21-12-2026-01; bản ghi firewall/EDR; danh sách tài khoản đã vô hiệu hóa
+A02,"Bảo toàn bằng chứng: ảnh RAM/ổ đĩa 3 máy chủ đầu tiên, WORM log SIEM, hash toàn bộ file log","R-03, R-07",Giảm,Điều tra số ATTT,T+1h đến T+6h,Biên bản bảo toàn + mã băm SHA-256; log forward thành công sang WORM
+A03,Bật MFA bắt buộc cho toàn bộ tài khoản quản trị nội bộ + tách tài khoản admin/power user,"R-01, V02",Giảm,Quản trị danh tính,T+24h (trong 24h đầu),Báo cáo 100% admin có MFA; ảnh chụp chính sách; kết quả đăng nhập thất bại không MFA
+A04,Kiểm thử khôi phục từ bản sao ngoại tuyến cách ly trong môi trường sandbox,"R-02, MH-05",Giảm,Quản trị sao lưu + ATTT,T+8h đến T+20h,"Biên bản MH-05: log khôi phục, mã băm dữ liệu, kết quả truy vấn mẫu, thời gian RTO/RPO"
+A05,"Tách miền danh tính sao lưu, bật immutable/air-gap, lịch sao lưu 4h (RPO ≤ 30p)","R-02, V03, V08",Giảm,Quản trị sao lưu,Ngày 1-30,Sơ đồ miền riêng; chính sách retention/WORM; 7 ngày log sao lưu liên tục
+A06,"Patch V01 (IdP), V04 (SQLi), V06 (RCE TMĐT); tăng cường WAF cho API công khai","R-01, R-04",Giảm,Quản trị hệ thống + Phòng ứng dụng,Ngày 1-14,Báo cáo quét lại 0/3 phát hiện Internet; bảng catalogue phiên bản; kết quả pentest
+A07,"Điều tra khả năng rò rỉ dữ liệu: log egress/DNS/proxy, lưu lượng ra, đối chiếu tuyên bố",R-03,Giảm / Làm rõ,Đơn vị điều tra số (có thể thuê bên thứ 3),Ngày 1-14,Báo cáo điều tra có kết luận có/không có bằng chứng; danh sách log và IP đã kiểm tra
+A08,"Chuyển nhật ký sang kho WORM riêng miền, đồng bộ NTP, hash chain","R-07, V07",Giảm,Phụ trách SIEM,Ngày 1-30,Cấu hình forward; thử nghiệm xóa log bị từ chối; báo cáo đối chiếu hash
+A09,Xây dựng và kiểm thử quy trình phục hồi RTO/RPO cho 7 dịch vụ trọng yếu,"R-04, R-05, R-06",Giảm,Ban phục hồi (CNTT + nghiệp vụ),Ngày 15-60,Tài liệu runbook; kết quả 2 lần diễn tập; bảng so sánh RTO/RPO mục tiêu vs thực tế
+A10,"Cập nhật danh mục tài sản, chủ sở hữu, RTO/RPO; rà soát 6 tháng/lần","R-08, MH-01",Giảm,Giám đốc CNTT,Ngày 15-30,Bàn giao danh mục 12 dịch vụ có chủ sở hữu ký duyệt; lịch rà soát
+A11,Mua bảo hiểm an ninh mạng / ransomware và thỏa thuận đối tác phản ứng khẩn cấp,"R-03, R-04",Chuyển giao,Giám đốc Tài chính,Ngày 30-60,Hợp đồng bảo hiểm; số hotline IR 24/7; điều khoản bồi hoàn
+A12,"Chấp nhận rủi ro còn lại sau khi đã áp dụng kiểm soát, có rà soát định kỳ","R-03, R-10",Chấp nhận có điều kiện,Ban Giám đốc,Ngày 60-90,Biên bản chấp nhận rủi ro có chữ ký; lịch rà soát 90 ngày

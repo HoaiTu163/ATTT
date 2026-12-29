@@ -1,0 +1,13 @@
+﻿ID,Tên dịch vụ/tài sản,Loại,Chủ sở hữu,Quy mô,Ưu tiên CIA,RTO_phút,RPO_phút,Phụ thuộc trực tiếp,Ghi chú
+S01,Dịch vụ bán hàng tại cửa hàng (POS chịu lỗi cục bộ),Ứng dụng,Giám đốc Bán hàng,35 cửa hàng / 35 TB,A > I > C,60,15,"S09, S06",Đã chạy cục bộ 6 giờ trong sự cố; cần đồng bộ lại tồn kho và đơn hàng
+S02,Đồng bộ tồn kho trung tâm,Ứng dụng,Giám đốc Chuỗi cung ứng,2 node,I > A > C,240,30,"S09, S04, S06",Dừng toàn phần; lệch tồn kho sau 6 giờ bán hàng cục bộ
+S03,Cổng thương mại điện tử (Web/API đặt hàng),Ứng dụng,Giám đốc TMĐT,2 node + CDN,A > C > I,120,15,"S09, S02, S06, S10",Ngừng hoạt động; mất đơn hàng trực tiếp
+S04,Báo cáo tài chính / Kế toán / ERP,Ứng dụng,Giám đốc Tài chính,2 node,I > C > A,480,0,"S09, S06",Dừng; yêu cầu RPO = 0 vì không chấp nhận mất bút toán
+S05,Dịch vụ danh tính & xác thực (AD / IdP),Danh tính,Trưởng phòng CNTT,2 DC + 12 máy chủ,A > C > I,30,15,"S06, S11",Tài khoản quản trị bị chiếm đoạt; MFA chưa áp dụng cho quản trị nội bộ
+S06,Máy chủ ứng dụng trung tâm (12 máy chủ),Hạ tầng,Trưởng phòng CNTT,12 máy chủ,A > I > C,120,30,"S11, S07",Nhiều máy chủ bị mã hóa trong sự cố
+S07,Sao lưu trực tuyến (cùng miền quản trị),Sao lưu,Trưởng phòng CNTT,1 cụm NAS,A > I > C,240,60,"S05, S06","KHÔNG được coi là kiểm soát hiệu quả: chia sẻ miền AD, nghi ngờ bị mã hóa"
+S08,"Sao lưu ngoại tuyến / bất biến (offline, immutable)",Sao lưu,Trưởng phòng CNTT,1 băng từ dùng riêng,A > I > C,480,1440,S11,"Bản gần nhất cách sự cố 7 ngày ⇒ RPO thực tế 7 ngày, vượt xa mục tiêu"
+S09,Cơ sở dữ liệu quản trị (SQL chính),Dữ liệu,Quản trị CSDL,2 node (1 bị mã hóa),I > A > C,120,15,"S06, S11","Chứa đơn hàng, tồn kho, khách hàng, tài chính"
+S10,Cổng thanh toán trực tuyến,Ứng dụng,Giám đốc Tài chính,1 cụm,C > I > A,180,15,"S03, S09, S06",Liên kết TMĐT và đối tác thanh toán
+S11,Nhật ký tập trung / SIEM (log trực quan lý),Nhật ký,Phụ trách ATTT,1 cụm + WORM,I > C > A,60,15,S06,Cần bảo toàn trước khi phục hồi để phục vụ điều tra rò rỉ
+S12,Quản trị thiết bị cửa hàng / mạng chi nhánh,Hạ tầng,Trưởng phòng Hạ tầng,35 cửa hàng,A > I > C,120,30,"S05, S06",VPN cửa hàng đã bật MFA; tương lai cần tách mạng và cấp quyền riêng

@@ -1,0 +1,17 @@
+﻿Thời điểm,Trạng thái,Sự kiện,Đơn vị thực hiện
+T+00:00,XÁC NHẬN,Phát hiện nhiều máy chủ bị mã hóa; thông báo báo động (cảnh báo EDR/SIEM),SOC / CNTT
+T+00:20,XÁC NHẬN,"Kích hoạt IRC; xác nhận POS vẫn chạy cục bộ, TMDT/tồn kho/tài chính dừng",Incident Commander
+T+00:45,XÁC NHẬN,"Lệnh cách ly: cắt VPN 35 cửa hàng, ngăn kết nối giữa 12 máy chủ và mạng sản xuất",Quản trị mạng
+T+01:15,XÁC NHẬN,Vô hiệu hóa tài khoản quản trị nghi bị chiếm; thu hồi session/token đang hoạt động,Quản trị danh tính
+T+02:00,XÁC NHẬN,Xác nhận sao lưu trực tuyến cùng miền AD → nghi ngờ bị ảnh hưởng; khóa không cho ghi/xóa,Quản trị sao lưu
+T+02:30,GIẢ THUYẾT,"Kẻ tấn công tuyên bố đã lấy dữ liệu khách hàng → CHƯA CÓ BẰNG CHỨNG, mở điều tra",IC + Pháp chế
+T+03:00,XÁC NHẬN,"Bảo toàn: dump 3 máy chủ đầu tiên, forward log sang WORM, tính SHA-256",Điều tra số
+T+04:00,CẦN KIỂM CHỨNG,Kiểm tra log egress/DNS/proxy 7 ngày gần nhất để xác nhận có/không có truyền dữ liệu ra,Điều tra số
+T+06:00,XÁC NHẬN,Bật MFA bắt buộc cho toàn bộ tài khoản quản trị nội bộ; tách tài khoản dịch vụ,Quản trị danh tính
+T+08:00,XÁC NHẬN,Khởi tạo khôi phục thử nghiệm từ bản ngoại tuyến trong sandbox (MH-05),Quản trị sao lưu
+T+10:30,XÁC NHẬN,Thử nghiệm thành công một máy chủ CSDL mẫu; đối chiếu mã băm và số bản ghi,Nhóm khôi phục
+T+12:00,CẦN KIỂM CHỨNG,Đối chiếu đơn hàng POS cục bộ 6 giờ với CSDL để lập kế hoạch đồng bộ lại,Bán hàng + CNTT
+T+14:00,XÁC NHẬN,"Thông báo kịch bản cho khách hàng/nhân sự: hệ thống đang xử lý, chưa khẳng định rò rỉ",Truyền thông
+T+18:00,XÁC NHẬN,Phục hồi dịch vụ danh tính và xác thực; reset KRBTGT 2 lần; xoay vòng secret,Quản trị danh tính
+T+20:00,XÁC NHẬN,Kết thúc kiểm thử MH-05; lập biên bản đề xuất phục hồi các dịch vụ theo thứ tự ưu tiên,IC
+T+24:00,XÁC NHẬN,Báo cáo tình hình 24h cho Ban Giám đốc; vẫn giữ kết luận 'chưa có bằng chứng rò rỉ',IC + Ban GD
